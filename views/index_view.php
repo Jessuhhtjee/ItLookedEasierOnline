@@ -33,7 +33,7 @@
             <nav>
                 <a href="./index.php">Home</a>
                 <a href="./recipes.php">Recipes</a>
-                <a href="./soon.php">Community</a>
+                <a href="./soon.php">Community (soon)</a>
             </nav>
 
         </div>
